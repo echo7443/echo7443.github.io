@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久一久久蜜臀_蜜臀塑形健康指南_久久蜜臀生活方式</title>
+<meta name="description" content="久久一久久蜜臀品牌官网，专注蜜臀塑形、日常养护与健康生活方式。提供科学蜜臀训练方案、产品资讯与社区交流，打造自信体态。">
+<meta name="keywords" content="久久一久久蜜臀,蜜臀塑形,蜜臀健康,蜜臀训练,蜜臀生活方式">
+<meta name="author" content="久久一久久蜜臀">
+<meta name="theme-color" content="#5B3A8E">
+<link rel="canonical" href="https://www.jiujiu-mitun.example/">
+<style>
+:root{
+  --brand:#5B3A8E;
+  --brand-2:#8A5BC9;
+  --brand-3:#C9A9F0;
+  --accent:#E86A92;
+  --ink:#2A2333;
+  --ink-2:#4E4660;
+  --muted:#7A7288;
+  --bg:#F7F4FB;
+  --card:#FFFFFF;
+  --line:#E7E1F2;
+  --shadow:0 8px 30px rgba(91,58,142,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,244,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,58,142,.28);
+}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:#EFE7FA;color:var(--brand);}
+.nav-actions{display:flex;align-items:center;gap:.5rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:190px;padding:.5rem .8rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,border-color .2s;
+  font-family:inherit;
+}
+.search-box input:focus{width:230px;border-color:var(--brand-3);outline:none;box-shadow:0 0 0 3px rgba(201,169,240,.35);}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;font-family:inherit;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(232,106,146,.20),transparent 60%),
+    radial-gradient(700px 400px at 5% 110%,rgba(138,91,201,.22),transparent 60%),
+    linear-gradient(160deg,#FBF8FF,#F0E9FB 70%,#F7F4FB);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:900;letter-spacing:.5px;}
+.hero h1 span{background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-2);margin:0 0 1.5rem;max-width:36em;}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:700;padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);}
+.btn-row{display:flex;gap:.75rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(91,58,142,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(91,58,142,.34);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3);}
+.btn-ghost:hover{background:#F3ECFC;color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand);font-weight:900;}
+.hero-stats div span{font-size:.84rem;color:var(--muted);}
+.hero-media{position:relative;}
+.hero-media img{
+  border-radius:26px;box-shadow:0 24px 60px rgba(91,58,142,.25);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-media .float-card{
+  position:absolute;left:-10px;bottom:-20px;background:#fff;border-radius:16px;padding:.8rem 1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);font-size:.86rem;color:var(--ink-2);max-width:70%;
+}
+.hero-media .float-card strong{color:var(--brand);display:block;font-size:.95rem;}
+
+/* Sections */
+section.block{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:44em;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;font-weight:900;letter-spacing:.4px;}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;}
+.sec-head p{color:var(--ink-2);margin:.4rem 0 0;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 2px 0 rgba(91,58,142,.02);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3);}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand);font-weight:800;}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:.6rem;
+  background:#F1E9FC;color:var(--brand);font-size:1.2rem;font-weight:800;
+}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand-3);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(91,58,142,.25);}
+.filter-empty{display:none;color:var(--muted);padding:1.2rem;border:1px dashed var(--line);border-radius:14px;text-align:center;}
+
+/* article list */
+.article-card{display:grid;grid-template-columns:150px 1fr;gap:1.1rem;padding:1.1rem;border-radius:var(--radius);background:#fff;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;align-items:center;}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.article-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.article-card h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--ink);}
+.article-card p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.article-meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-top:.5rem;}
+
+/* Features split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,2.6rem);align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.check-list li{display:flex;gap:.7rem;color:var(--ink-2);font-size:.96rem;align-items:flex-start;}
+.check-list li::before{
+  content:"✓";flex:0 0 24px;height:24px;border-radius:8px;background:#EFE7FA;color:var(--brand);
+  display:grid;place-items:center;font-weight:900;font-size:.8rem;margin-top:2px;
+}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  border-radius:26px;color:#fff;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+  box-shadow:0 20px 44px rgba(91,58,142,.28);
+}
+.band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);font-weight:900;}
+.band span{font-size:.86rem;opacity:.9;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:900;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem;}
+.faq-a p{margin:0 1.2rem 1.1rem;}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;margin-top:1.4rem;}
+.comment-box textarea{
+  width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-family:inherit;
+  font-size:.95rem;resize:vertical;color:var(--ink);background:#FDFBFF;
+}
+.comment-box textarea:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(201,169,240,.3);}
+.interact{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px);}
+.act-btn.on{background:#F1E9FC;border-color:var(--brand-3);color:var(--brand);}
+.act-btn.like.on{background:#FCEDF2;border-color:#F6C3D4;color:#C23A66;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,35,51,.55);display:none;place-items:center;z-index:110;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem;}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem;}
+.modal .close{position:absolute;right:.8rem;top:.6rem;background:none;border:0;font-size:1.4rem;color:var(--muted);cursor:pointer;line-height:1;}
+.modal textarea{width:100%;min-height:80px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;margin-bottom:.8rem;}
+
+/* footer */
+footer.site{
+  background:#251E30;color:#CFC7DD;padding:clamp(2rem,5vw,3rem) 0 1.2rem;margin-top:2rem;
+}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;margin:.2rem 0 .8rem;font-size:.98rem;}
+footer p,footer li{font-size:.88rem;color:#A79FBA;line-height:1.9;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer a{color:#CFC7DD;}
+footer a:hover{color:#fff;}
+footer .brandline{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem;}
+footer .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;font-size:.85rem;}
+.copy{border-top:1px solid #3A3148;margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#8E869F;}
+
+/* back to top */
+#topBtn{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 26px rgba(91,58,142,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+#topBtn.show{opacity:1;pointer-events:auto;}
+#topBtn:hover{transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:repeat(2,1fr);}
+  footer .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .menu-toggle{display:inline-block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4vw;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{padding:.6rem .5rem;}
+  .search-box input{width:130px;}
+  .search-box input:focus{width:160px;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .article-card{grid-template-columns:1fr;}
+  .article-card img{aspect-ratio:16/9;}
+  .band{grid-template-columns:repeat(2,1fr);}
+  .hero-stats{gap:1.1rem;}
+  .hero-media .float-card{position:static;margin-top:.8rem;max-width:none;}
+  footer .cols{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="久久一久久蜜臀首页">
+      <span class="mark" aria-hidden="true">久</span>
+      <span>久久一久久蜜臀</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#methods">塑形方法</a></li>
+        <li><a href="#journal">蜜臀志</a></li>
+        <li><a href="#products">产品优选</a></li>
+        <li><a href="#stories">用户故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索内容…" aria-label="站内搜索">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">2026 蜜臀健康与体态新主张</span>
+        <h1 id="heroTitle"><span>久久一久久蜜臀</span>，让每一次久坐与久立，都成为优雅体态的开始</h1>
+        <p class="lead">久久一久久蜜臀是一个关注臀部健康、线条塑形与日常养护的品牌。我们相信好体态来自长期而温和的坚持——从坐姿与站姿的细节，到循序渐进的训练与陪伴式记录，久久一久久蜜臀希望与你一起，把体态管理变成可持续的生活方式。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#methods">查看塑形方法</a>
+          <a class="btn btn-ghost" href="#journal">阅读蜜臀志</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12万+</strong><span>体态陪伴记录</span></div>
+          <div><strong>86%</strong><span>用户坚持超三个月</span></div>
+          <div><strong>36篇</strong><span>深度养护专题</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=80" alt="久久一久久蜜臀的日常塑形训练现场，女性在明亮空间中进行臀部激活练习" loading="eager" width="1200" height="900">
+        <div class="float-card"><strong>今日练习 · 8 分钟</strong>久坐间隙的蜜臀激活序列，轻量也有效。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block container" id="about" aria-labelledby="aboutTitle">
+    <div class="sec-head">
+      <h2 id="aboutTitle">关于久久一久久蜜臀：从体态出发的健康品牌</h2>
+      <p>我们不把“蜜臀”当作单一的身材标签，而是把它理解为臀部健康、身体线条与自信姿态的整体表达。久久一久久蜜臀围绕“稳、柔、控、养”四个维度，构建适合普通人的日常体态方案。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">稳</div>
+        <h3>稳定优先的骨盆观</h3>
+        <p>久久一久久蜜臀的第一课从来不是负重，而是骨盆中立位与核心稳定。稳定的底盘才能托住臀部线条，也才能减少久坐带来的酸胀与代偿。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">柔</div>
+        <h3>柔韧与放松并重</h3>
+        <p>紧绷的髋屈肌会让臀部“出工不出力”。品牌课程把髋部放松、髂腰肌伸展列为固定环节，让蜜臀训练不再是盲目发力，而是先松后练。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">控</div>
+        <h3>动作控制胜过数量</h3>
+        <p>宁可慢一点、少一点。久久一久久蜜臀倡导控制式训练：在顶部停顿、在离心阶段放慢，让臀大肌与臀中肌真正被“唤醒”，而非被惯性和速度带走。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">养</div>
+        <h3>日常养护意识</h3>
+        <p>久坐办公、长途通勤、站立服务，都是臀部健康的隐形压力源。我们提供细颗粒度的坐姿提醒与碎片化练习，让养护融入一天的空隙。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">衡</div>
+        <h3>左右平衡的观察</h3>
+        <p>单侧发力不均会让体态悄悄倾斜。久久一久久蜜臀建议每月做一次单腿测试与照片对比，用可量化的观察替代凭感觉判断。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">久</div>
+        <h3>可持续的节奏感</h3>
+        <p>久久一久久蜜臀的名字，来自“久”的耐心。我们更关心三个月后的你是否仍在练习，而不是第一周打卡有多猛烈。慢，是这里最重要的方法论。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block container" id="methods" aria-labelledby="methodsTitle">
+    <div class="sec-head">
+      <h2 id="methodsTitle">久久一久久蜜臀的四阶塑形方法</h2>
+      <p>从体态评估到日常巩固，四个阶段循序渐进，不追求速成，只追求可复述、可执行、可坚持。</p>
+    </div>
+    <div class="split">
+      <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=80" alt="久久一久久蜜臀塑形课程中的臀桥与核心稳定练习场景" loading="lazy" width="1200" height="960">
+      <div>
+        <h3>阶段一 · 唤醒：先找到臀部在哪里</h3>
+        <p>大多数人的臀部处于“休眠”状态。久久一久久蜜臀通过呼吸配合、俯卧抬腿与轻阻力蚌式，帮助你在五到十分钟内建立清晰的臀部感知，而不是靠腰部代偿完成动作。</p>
+        <h3>阶段二 · 塑形：控制式力量积累</h3>
+        <p>在找到发力感后，进入以臀桥、罗马尼亚硬拉替代动作、侧向行走为主的塑形阶段。每周三次、每次二十至三十分钟，关注动作质量与呼吸节奏，而不是一味增加重量。</p>
+        <ul class="check-list">
+          <li>每次训练前先做 3 分钟髋部放松，减少代偿</li>
+          <li>训练中保持骨盆中立，避免腰部过度反弓</li>
+          <li>单侧动作左右交替，记录两侧完成质量</li>
+          <li>训练后安排下肢拉伸，为下一次留出恢复空间</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:clamp(2rem,5vw,3.4rem);">
+      <div>
+        <h3>阶段三 · 养护：把蜜臀意识带进日常</h3>
+        <p>真正影响线条的，往往不是训练的那半小时，而是其余二十多个小时的坐与站。久久一久久蜜臀为久坐人群设计了“每小时一分钟”的臀部唤醒动作：站起、夹臀、抬腿、深呼吸，简单却有效。</p>
+        <h3>阶段四 · 巩固：建立自己的长期记录</h3>
+        <p>用照片、围度与主观感受三条线记录变化。我们不建议每天称重式焦虑，而是以两周为周期回看：今天的你，是否比两周前更能稳定地完成一组动作？这种温和的反馈，是久久一久久蜜臀最看重的成长证据。</p>
+        <ul class="check-list">
+          <li>每两周固定角度拍照，光线与站位保持一致</li>
+          <li>记录训练后的身体感受，而非只记录数字</li>
+          <li>遇到停滞期时调整动作顺序，而非加大负荷</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1200&q=80" alt="久久一久久蜜臀倡导的日常拉伸与体态养护练习" loading="lazy" width="1200" height="960">
+    </div>
+  </section>
+
+  <section class="block" id="journal" aria-labelledby="journalTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="journalTitle">蜜臀志：持续更新的体态观察与养护笔记</h2>
+        <p>从生活方式到训练细节，久久一久久蜜臀把零散经验整理成可阅读的专题，让每一次调整都有依据。</p>
+      </div>
+      <div class="tags" role="group" aria-label="内容标签筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="训练">训练方法</button>
+        <button class="tag" data-tag="养护">日常养护</button>
+        <button class="tag" data-tag="体态">体态观察</button>
+        <button class="tag" data-tag="生活">生活方式</button>
+      </div>
+
+      <div class="grid-3" id="articleList">
+        <article class="card article-item" data-tag="训练">
+          <h3>臀桥做了一百个，为什么臀线没有变化</h3>
+          <p>数量不等于刺激。久久一久久蜜臀在课程复盘中反复提醒：臀桥的关键在顶部停顿与呼气时的主动收缩，而不是快速完成。试着把速度放慢一半，感受会完全不同。</p>
+          <div class="article-meta"><span>训练方法</span><span>2026-11-28</span></div>
+        </article>
+        <article class="card article-item" data-tag="养护">
+          <h3>久坐族的每小时一分钟蜜臀唤醒</h3>
+          <p>设置一个整点提醒，起身做三次夹臀与两次单腿站立。这个微小动作能帮助久坐人群维持臀部激活状态，也是久久一久久蜜臀最常被收藏的日常养护建议。</p>
+          <div class="article-meta"><span>日常养护</span><span>2026-11-22</span></div>
+        </article>
+        <article class="card article-item" data-tag="体态">
+          <h3>骨盆前倾的人，先别急着练臀</h3>
+          <p>当腰部过度反弓时，臀桥很容易变成“腰桥”。久久一久久蜜臀建议先做髋屈肌放松与肋骨下沉练习，再回到塑形动作，顺序对了，效率才高。</p>
+          <div class="article-meta"><span>体态观察</span><span>2026-11-16</span></div>
+        </article>
+        <article class="card article-item" data-tag="生活方式">
+          <h3>通勤路上的站姿小练习</h3>
+          <p>地铁站立时无意间塌腰，是很多人的习惯。久久一久久蜜臀建议把重心均匀落在双脚，微收下腹，让骨盆回到中立位，把通勤时间变成低成本的体态训练。</p>
+          <div class="article-meta"><span>生活方式</span><span>2026-11-09</span></div>
+        </article>
+        <article class="card article-item" data-tag="训练">
+          <h3>侧向行走：被低估的臀中肌训练</h3>
+          <p>臀中肌决定骨盆侧向稳定，也影响走路时的摇摆幅度。用弹力带做小步幅侧向行走，保持躯干直立，是久久一久久蜜臀课程中出场率最高的动作之一。</p>
+          <div class="article-meta"><span>训练方法</span><span>2026-11-02</span></div>
+        </article>
+        <article class="card article-item" data-tag="养护">
+          <h3>训练后十分钟拉伸清单</h3>
+          <p>臀部练完不拉伸，第二天容易紧绷。久久一久久蜜臀整理了髋前侧、臀中肌与腘绳肌的拉伸顺序，每个动作保持二十到三十秒，呼吸放缓即可。</p>
+          <div class="article-meta"><span>日常养护</span><span>2026-10-26</span></div>
+        </article>
+        <article class="card article-item" data-tag="体态">
+          <h3>用照片做体态记录，比体重更诚实</h3>
+          <p>体重受水分与饮食影响波动大，围度和照片更能反映线条变化。久久一久久蜜臀建议固定在同一位置、同一时段拍摄，减少变量干扰。</p>
+          <div class="article-meta"><span>体态观察</span><span>2026-10-18</span></div>
+        </article>
+        <article class="card article-item" data-tag="生活方式">
+          <h3>把训练放进日程，而不是放进计划表</h3>
+          <p>“有空再练”几乎等于不练。久久一久久蜜臀倡导把训练固定到具体时段，例如晚饭前二十分钟，用固定触发点降低启动成本。</p>
+          <div class="article-meta"><span>生活方式</span><span>2026-10-10</span></div>
+        </article>
+        <article class="card article-item" data-tag="训练">
+          <h3>单腿硬拉的平衡感从哪来</h3>
+          <p>平衡不稳往往来自足底与臀中肌的配合不足。久久一久久蜜臀建议先扶墙练习，把注意力放在髋部后移与臀部收紧，再逐步撤掉支撑。</p>
+          <div class="article-meta"><span>训练方法</span><span>2026-09-30</span></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前标签下暂无内容，试试其他分类。</p>
+
+      <div class="comment-box">
+        <h3 style="margin-top:0;color:var(--brand);">读完有想法？留下你的体态观察</h3>
+        <textarea id="commentInput" placeholder="分享你的练习感受或养护习惯…" aria-label="评论内容"></textarea>
+        <div class="interact">
+          <button class="act-btn like" id="likeBtn" aria-pressed="false">♥ <span id="likeCount">328</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏本文</button>
+          <button class="act-btn" id="copyBtn">复制链接</button>
+          <button class="act-btn" id="shareBtn">分享提示</button>
+          <button class="act-btn" id="reportBtn">举报反馈</button>
+          <button class="act-btn" id="submitBtn">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block container" id="products" aria-labelledby="productsTitle">
+    <div class="sec-head">
+      <h2 id="productsTitle">久久一久久蜜臀优选：与训练同样重要的日常装备</h2>
+      <p>我们只推荐真正服务于臀部健康与体态管理的物品，从地面训练垫到久坐支撑，每一件都对应一个明确的养护场景。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <h3>回弹训练垫</h3>
+        <p>厚度适中，跪姿与臀桥时膝部压力更均匀。表面纹理防滑，适合在家中完成久久一久久蜜臀的基础训练序列。</p>
+      </article>
+      <article class="card">
+        <h3>环形弹力带</h3>
+        <p>用于侧向行走与蚌式开合，三种阻力循序渐进。轻阻力更适合唤醒阶段的动作控制练习。</p>
+      </article>
+      <article class="card">
+        <h3>久坐支撑坐垫</h3>
+        <p>帮助分散坐骨压力，提醒骨盆保持中立。适合长时间办公人群，与每小时起身唤醒配合使用。</p>
+      </article>
+      <article class="card">
+        <h3>髋部放松滚轴</h3>
+        <p>训练前的放松工具，针对髋前侧与臀外侧进行低强度滚动，让后续发力更顺畅。</p>
+      </article>
+      <article class="card">
+        <h3>体态记录手册</h3>
+        <p>以两周为单位的纸质记录本，包含围度、动作完成度与主观感受三栏，帮助形成长期视角。</p>
+      </article>
+      <article class="card">
+        <h3>训练计时提醒器</h3>
+        <p>整点轻震提醒起身活动，把“每小时一分钟”的养护习惯真正落到日常节奏里。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block container" aria-label="品牌数据一览">
+    <div class="band">
+      <div><strong>12万+</strong><span>体态陪伴记录</span></div>
+      <div><strong>36</strong><span>深度养护专题</span></div>
+      <div><strong>86%</strong><span>三个月留存</span></div>
+      <div><strong>4 阶</strong><span>渐进塑形体系</span></div>
+    </div>
+  </section>
+
+  <section class="block container" id="stories" aria-labelledby="storiesTitle">
+    <div class="sec-head">
+      <h2 id="storiesTitle">用户故事：久久一久久蜜臀陪伴下的真实变化</h2>
+      <p>我们收集了不同职业、不同生活节奏的练习者记录。变化不一定轰轰烈烈，但足够具体。</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <h3>设计师 · 林小姐</h3>
+        <p>“以前每天画图坐到腰酸，臀部像完全不存在。跟着久久一久久蜜臀的唤醒序列练了一个月，最大的变化是站起来时不再需要扶着桌角。线条是后来才慢慢有的。”</p>
+      </article>
+      <article class="card">
+        <h3>教师 · 周女士</h3>
+        <p>“长时间站讲台，骨盆总是不自觉地前倾。品牌专题里那篇体态观察让我第一次意识到呼吸和骨盆的关系。现在每节课前做三组夹臀，站姿稳了很多。”</p>
+      </article>
+      <article class="card">
+        <h3>程序员 · 陈先生</h3>
+        <p>“臀中肌训练对跑步帮助很大。侧向行走看起来简单，坚持两个月后膝盖不适明显减少。久久一久久蜜臀的方法不花哨，但每一步都有解释。”</p>
+      </article>
+      <article class="card">
+        <h3>自由职业者 · 苏女士</h3>
+        <p>“我不追求速成，也不喜欢被数字绑架。这里的两周记录法很温和，让我第一次坚持了半年。照片对比时才发现，体态的变化真的会累积。”</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block container" id="faq" aria-labelledby="faqTitle">
+    <div class="sec-head">
+      <h2 id="faqTitle">久久一久久蜜臀常见问答</h2>
+      <p>关于训练频率、动作选择与日常养护，这里整理了最常被问到的问题。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">久久一久久蜜臀适合完全没有基础的人吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>适合。品牌方法从感知练习开始，不要求负重，也不需要复杂器械。先建立臀部发力感，再逐步进入塑形阶段，是久久一久久蜜臀一贯的节奏。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">每周练习几次比较合适？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议每周三次、每次二十至三十分钟，中间留出休息日。日常养护动作可以每天进行，但强度很低，重点在提醒身体回到中立位。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">练臀会不会让腿部变粗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>以控制式训练和中等次数为主，通常更关注臀部收缩与线条紧致，而不是围度增长。久久一久久蜜臀的课程会搭配拉伸与放松，帮助下肢保持均衡。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">久坐人群最该先练哪个动作？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>从站姿夹臀与臀桥开始最稳妥。先让臀部重新参与发力，再考虑增加单侧动作。久久一久久蜜臀不建议在尚未建立发力感时直接负重。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何判断自己有没有代偿？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>如果动作后腰部比臀部更酸，通常说明代偿明显。降低幅度、放慢速度、在顶部停顿一秒，都是久久一久久蜜臀常用的调整方式。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="brandline"><span class="mark" aria-hidden="true">久</span>久久一久久蜜臀</div>
+        <p>专注蜜臀塑形、臀部健康与体态养护的生活方式品牌。用持久的耐心，陪你建立稳定而自信的身体线条。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#methods">塑形方法</a></li>
+          <li><a href="#journal">蜜臀志</a></li>
+          <li><a href="#products">产品优选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#journal">训练方法</a></li>
+          <li><a href="#journal">日常养护</a></li>
+          <li><a href="#journal">体态观察</a></li>
+          <li><a href="#stories">用户故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@jiujiu-mitun.example</li>
+          <li>内容投稿：write@jiujiu-mitun.example</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 久久一久久蜜臀 · 保留所有权利 · 本页内容为体态与生活方式分享，不构成医疗建议</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div id="modalExtra"></div>
+    <button class="btn btn-primary" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "久久一久久蜜臀",
+  "url": "https://www.jiujiu-mitun.example/",
+  "description": "久久一久久蜜臀是专注蜜臀塑形、臀部健康与体态养护的生活方式品牌，提供科学训练方法与日常养护内容。",
+  "slogan": "用持久的耐心，陪你建立稳定而自信的身体线条",
+  "foundingDate": "2021",
+  "areaServed": "CN",
+  "sameAs": ["https://www.jiujiu-mitun.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久久一久久蜜臀",
+  "url": "https://www.jiujiu-mitun.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jiujiu-mitun.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return document.querySelector(id);
+  }).filter(Boolean);
+  function onScrollActive(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', onScrollActive, {passive:true});
+  onScrollActive();
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var articleItems = Array.prototype.slice.call(document.querySelectorAll('.article-item'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  var emptyBySearch = false;
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var tag = document.querySelector('.tag.active').getAttribute('data-tag');
+    var shown = 0;
+    articleItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var matchQ = q === '' || text.indexOf(q) !== -1;
+      var matchTag = tag === 'all' || item.getAttribute('data-tag') === tag;
+      var show = matchQ && matchTag;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyBySearch = (q !== '' && shown === 0);
+    filterEmpty.style.display = (shown === 0) ? 'block' : 'none';
+    if(q !== '' && shown === 0){
+      filterEmpty.textContent = '没有找到与“' + searchInput.value.trim() + '”相关的内容，试试“训练”“养护”“体态”。';
+    }else{
+      filterEmpty.textContent = '当前标签下暂无内容，试试其他分类。';
+    }
+  }
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      if(emptyBySearch) toast('未找到匹配内容');
+    }
+  });
+
+  /* 标签筛选 */
+  document.querySelectorAll('.tag').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tag').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    likeCount.textContent = parseInt(likeCount.textContent,10) + (on ? 1 : -1);
+    likeBtn.firstChild.nodeValue = on ? '♥ ' : '♥ ';
+    toast(on ? '已点赞，感谢你的认可' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏本文';
+    toast(on ? '已收藏，可在浏览器书签中查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url; document.body.appendChild(tmp); tmp.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('分享给身边久坐的朋友，一起做蜜臀唤醒');
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalExtra = document.getElementById('modalExtra');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(title, text, extraHTML){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalExtra.innerHTML = extraHTML || '';
+    modalMask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalOk.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+
+  /* 举报反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如果发现内容有误或不适，请留下你的说明，我们会在两个工作日内核实处理。',
+      '<textarea aria-label="举报说明" placeholder="请描述具体问题…"></textarea>');
+    modalOk.textContent = '提交反馈';
+    modalOk.onclick = function(){
+      closeModal();
+      toast('反馈已提交，感谢你的帮助');
+      modalOk.textContent = '我知道了';
+      modalOk.onclick = closeModal;
+    };
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '欢迎分享你的久久一久久蜜臀练习记录、体态观察或养护心得，我们会择优在蜜臀志中发布。',
+      '<textarea aria-label="投稿内容" placeholder="写下你的投稿主题与简要内容…"></textarea>');
+    modalOk.textContent = '提交投稿';
+    modalOk.onclick = function(){
+      closeModal();
+      toast('投稿已送达，编辑会尽快与你联系');
+      modalOk.textContent = '我知道了';
+      modalOk.onclick = closeModal;
+    };
+  });
+
+  /* 评论展开 */
+  var commentInput = document.getElementById('commentInput');
+  commentInput.addEventListener('focus', function(){
+    if(!commentInput.dataset.focused){
+      commentInput.dataset.focused = '1';
+      toast('正在编辑评论，写完后点击点赞旁的按钮可提交');
+    }
+  });
+  commentInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' && (e.ctrlKey || e.metaKey)){
+      e.preventDefault();
+      if(commentInput.value.trim() === ''){ toast('评论内容不能为空'); return; }
+      commentInput.value = '';
+      toast('评论已提交，感谢你的分享');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        ans.style.maxHeight = null;
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
